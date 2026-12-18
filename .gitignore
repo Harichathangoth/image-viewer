@@ -1,0 +1,23 @@
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build & Packaging Outputs
+build/
+dist/
+*.spec.bak
+
+# IDE & OS Files
+.vscode/*
+!.vscode/settings.json
+Thumbs.db
+Desktop.ini
+*.log
+*.db
